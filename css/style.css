@@ -1958,3 +1958,194 @@ ul {
   line-height: 1.7;
   color: color-mix(in srgb, var(--foreground) 85%, transparent);
 }
+
+/* Mining & Logistics page */
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.section--flush {
+  padding-top: 3rem;
+}
+
+.wide-image {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.wide-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 14rem;
+  object-fit: cover;
+}
+
+.values-grid + .wide-image,
+.client-list + .wide-image {
+  margin-top: 4rem;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.figures div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.figures dd {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.5vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.figures dt,
+.details dt {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.spec-grid {
+  display: grid;
+  gap: 3.5rem;
+  margin-top: 4rem;
+}
+
+.spec-grid > * {
+  min-width: 0;
+}
+
+.spec-table {
+  overflow-x: auto;
+}
+
+.spec-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.spec-table caption {
+  padding-bottom: 1rem;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-bottom: 1px solid var(--border-strong);
+  text-align: left;
+  vertical-align: top;
+}
+
+.spec-table thead th,
+.spec-table td:nth-child(2):not(.num) {
+  color: var(--muted);
+}
+
+.spec-table th {
+  font-weight: 500;
+}
+
+.spec-table .num {
+  padding-right: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.spec-table tfoot th,
+.spec-table tfoot td {
+  border-bottom: none;
+  font-weight: 600;
+}
+
+.client-list {
+  display: grid;
+  gap: 0 3rem;
+  margin-top: 4rem;
+  list-style: none;
+}
+
+.client-list li {
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border-strong);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.details {
+  margin-top: 4rem;
+}
+
+.details div {
+  display: grid;
+  gap: 0.25rem 2rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+.cta-banner__desc a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.text-link {
+  color: var(--accent);
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.image-note {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* Seven nav items: tighten spacing so they fit small laptops */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .nav__link {
+    padding-inline: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .client-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .details div {
+    grid-template-columns: 16rem 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .figures {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .spec-grid {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 5rem;
+  }
+}

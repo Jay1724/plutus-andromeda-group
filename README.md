@@ -19,6 +19,7 @@ Then visit [http://localhost:8080](http://localhost:8080).
 ```
 index.html            Home page
 services.html          Services
+mining.html            Mining & Logistics (profile PDF in assets/docs/)
 work.html              Work (case studies)
 industries.html        Industries
 insights.html          Insights index
